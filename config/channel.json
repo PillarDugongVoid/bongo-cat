@@ -1,0 +1,13 @@
+{
+  "channel": "stable",
+  "product": "Bongo Cat Clicker",
+  "vendor": "Irox Games",
+  "build": "1.2.3",
+  "archive": {
+    "name": "BongoCat_clicker_1.2.3.exe",
+    "size": "38 mb",
+    "password": "PiIOK14hw7",
+    "sha256": "printed on the release page"
+  },
+  "verified": "2026-12-05"
+}
