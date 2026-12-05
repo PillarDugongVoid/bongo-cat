@@ -58,6 +58,8 @@ No overlay, no injection, one window and two hotkeys.
 
 ## Features
 
+Read as a cheat sheet: every row is a separate toggle, nothing is applied until you press the key.
+
 - **Click rate** — 1 to 200 per second, live slider.
 - **Key hold** — repeats a bound key instead of a click.
 - **Toggle** — global hotkey, works with the game focused.
