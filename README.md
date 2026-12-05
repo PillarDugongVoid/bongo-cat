@@ -60,10 +60,10 @@ No overlay, no injection, one window and two hotkeys.
 
 Read as a cheat sheet: every row is a separate toggle, nothing is applied until you press the key.
 
-- **Click rate** — 1 to 200 per second, live slider.
+- **Click rate (ESP-free autoclicker)** — 1 to 200 per second, live slider.
 - **Key hold** — repeats a bound key instead of a click.
 - **Toggle** — global hotkey, works with the game focused.
-- **Jitter** — small random delay so the pattern is not a metronome.
+- **Jitter** — small random delay so the pattern is not a metronome and the cheat stays unseen.
 - **Portable** — single executable, no install, settings in one file.
 
 ---
